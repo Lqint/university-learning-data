@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "如使用本数据集，请注明作者、版本、仓库链接及改动。"
+title: "高校课程与学习能力数据集"
+type: dataset
+authors:
+  - name: "Lqint"
+version: "1.0.0"
+date-released: 2026-12-24
+license: CC-BY-4.0
+url: "https://github.com/Lqint/university-learning-data/tree/v1.0.0"

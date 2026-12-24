@@ -1,0 +1,3715 @@
+{
+  "version": "1.0.0",
+  "plans": [
+    {
+      "plan_id": "gz_plan:020301K",
+      "institution": "广州航海学院",
+      "cohort": "2025版",
+      "school": "数字经济与贸易学院",
+      "local_code": "020301K",
+      "local_title": "金融学",
+      "source": "gzmtu25",
+      "locator": "PDF p.643–663"
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "institution": "广州航海学院",
+      "cohort": "2025版",
+      "school": "AI学院(人工智能学院)",
+      "local_code": "080901",
+      "local_title": "计算机科学与技术",
+      "source": "gzmtu25",
+      "locator": "PDF p.685–706"
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "institution": "上海交通大学",
+      "cohort": "2026级",
+      "school": "安泰经济与管理学院",
+      "local_code": "120108T",
+      "local_title": "大数据管理与应用(大数据和商务管理)",
+      "source": "sjtu26-001",
+      "locator": "安泰经济与管理学院 · 2026级 · 120108T"
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "institution": "上海交通大学",
+      "cohort": "2026级",
+      "school": "安泰经济与管理学院",
+      "local_code": "020104",
+      "local_title": "金融学",
+      "source": "sjtu26-004",
+      "locator": "安泰经济与管理学院 · 2026级 · 020104"
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "institution": "上海交通大学",
+      "cohort": "2026级",
+      "school": "安泰经济与管理学院",
+      "local_code": "110401J",
+      "local_title": "经济学",
+      "source": "sjtu26-008",
+      "locator": "安泰经济与管理学院 · 2026级 · 110401J"
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "institution": "上海交通大学",
+      "cohort": "2026级",
+      "school": "计算机学院",
+      "local_code": "080901",
+      "local_title": "计算机科学与技术",
+      "source": "sjtu26-091",
+      "locator": "计算机学院 · 2026级 · 080901"
+    }
+  ],
+  "courses": [
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:ffd1bfa24f057581",
+      "local_code": "42013021",
+      "course": "AI+金融建模",
+      "credits": 2.0,
+      "suggested_term": "7",
+      "source": "gzmtu25",
+      "locator": "PDF p.661 · 表区1行7 · 42013021",
+      "module": "2选1",
+      "semester": 7
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:13e5b261e51ed344",
+      "local_code": "42013010",
+      "course": "证券投资学",
+      "credits": 2.0,
+      "suggested_term": "5",
+      "source": "gzmtu25",
+      "locator": "PDF p.660 · 表区1行8 · 42013010",
+      "module": "4选3",
+      "semester": 5
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:8de7a860c4db489f",
+      "local_code": "42013011",
+      "course": "金融工程",
+      "credits": 2.0,
+      "suggested_term": "5",
+      "source": "gzmtu25",
+      "locator": "PDF p.660 · 表区1行9 · 42013011",
+      "module": "4选3",
+      "semester": 5
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:91c580c95ab60075",
+      "local_code": "00001056",
+      "course": "人工智能概论",
+      "credits": 1.0,
+      "suggested_term": "2",
+      "source": "gzmtu25",
+      "locator": "PDF p.656 · 表区1行11 · 00001056",
+      "module": "必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:6598dbf97bb15c65",
+      "local_code": "00002029",
+      "course": "高等数学CI",
+      "credits": 4.0,
+      "suggested_term": "1",
+      "source": "gzmtu25",
+      "locator": "PDF p.658 · 表区1行5 · 00002029",
+      "module": "必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:1007f15083405d61",
+      "local_code": "00002030",
+      "course": "高等数学CII",
+      "credits": 4.0,
+      "suggested_term": "2",
+      "source": "gzmtu25",
+      "locator": "PDF p.658 · 表区1行6 · 00002030",
+      "module": "必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:52db933191409ebc",
+      "local_code": "00002031",
+      "course": "线性代数A",
+      "credits": 3.0,
+      "suggested_term": "2",
+      "source": "gzmtu25",
+      "locator": "PDF p.658 · 表区1行8 · 00002031",
+      "module": "必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:99bd48212c7b2f91",
+      "local_code": "00002033",
+      "course": "概率论与数理统计",
+      "credits": 2.0,
+      "suggested_term": "3",
+      "source": "gzmtu25",
+      "locator": "PDF p.658 · 表区1行9 · 00002033",
+      "module": "必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:52aec73e82fb5f06",
+      "local_code": "42013003",
+      "course": "微观经济学",
+      "credits": 3.0,
+      "suggested_term": "3",
+      "source": "gzmtu25",
+      "locator": "PDF p.658 · 表区1行14 · 42013003",
+      "module": "必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:a37839b476584c0b",
+      "local_code": "42003010",
+      "course": "计量经济学",
+      "credits": 3.0,
+      "suggested_term": "5",
+      "source": "gzmtu25",
+      "locator": "PDF p.659 · 表区1行4 · 42003010",
+      "module": "必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:4a0a1760cbca2538",
+      "local_code": "42003002",
+      "course": "统计学",
+      "credits": 2.5,
+      "suggested_term": "4",
+      "source": "gzmtu25",
+      "locator": "PDF p.659 · 表区1行7 · 42003002",
+      "module": "必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:6058f9546dc0d1ca",
+      "local_code": "42013004",
+      "course": "宏观经济学",
+      "credits": 2.5,
+      "suggested_term": "4",
+      "source": "gzmtu25",
+      "locator": "PDF p.659 · 表区1行8 · 42013004",
+      "module": "必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:a03313aadc7016bb",
+      "local_code": "42013015",
+      "course": "金融风险管理与监管科技",
+      "credits": 2.5,
+      "suggested_term": "6",
+      "source": "gzmtu25",
+      "locator": "PDF p.660 · 表区1行4 · 42013015",
+      "module": "必修",
+      "semester": 6
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:df7f319d9bb809e9",
+      "local_code": "42013016",
+      "course": "公司金融学",
+      "credits": 2.5,
+      "suggested_term": "6",
+      "source": "gzmtu25",
+      "locator": "PDF p.660 · 表区1行5 · 42013016",
+      "module": "必修",
+      "semester": 6
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:2009c35a2dc35ae3",
+      "local_code": "42014002",
+      "course": "Python金融数据分析与可视化",
+      "credits": 3.0,
+      "suggested_term": "7",
+      "source": "gzmtu25",
+      "locator": "PDF p.662 · 表区1行4 · 42014002",
+      "module": "必修",
+      "semester": 7
+    },
+    {
+      "plan_id": "gz_plan:020301K",
+      "course_id": "gz_course:7ffcfd4fd05164c9",
+      "local_code": "42015003",
+      "course": "证券投资模拟实验",
+      "credits": 1.0,
+      "suggested_term": "5",
+      "source": "gzmtu25",
+      "locator": "PDF p.662 · 表区1行10 · 42015003",
+      "module": "必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:39339b7b38be74c8",
+      "local_code": "00002025",
+      "course": "高等数学AI",
+      "credits": 5.0,
+      "suggested_term": "1",
+      "source": "gzmtu25",
+      "locator": "PDF p.701 · 表区1行7 · 00002025",
+      "module": "必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:903aa631c6af6cef",
+      "local_code": "00002026",
+      "course": "高等数学AII",
+      "credits": 5.0,
+      "suggested_term": "2",
+      "source": "gzmtu25",
+      "locator": "PDF p.701 · 表区1行8 · 00002026",
+      "module": "必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:a066e14de232031d",
+      "local_code": "32012002",
+      "course": "概率论与数理统计",
+      "credits": 3.0,
+      "suggested_term": "3",
+      "source": "gzmtu25",
+      "locator": "PDF p.701 · 表区1行12 · 32012002",
+      "module": "必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:9041b6a1d2554995",
+      "local_code": "32013001",
+      "course": "程序设计基础",
+      "credits": 2.5,
+      "suggested_term": "1",
+      "source": "gzmtu25",
+      "locator": "PDF p.701 · 表区1行16 · 32013001",
+      "module": "必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:2bd473c78b11d36c",
+      "local_code": "32013002",
+      "course": "离散数学",
+      "credits": 3.0,
+      "suggested_term": "2",
+      "source": "gzmtu25",
+      "locator": "PDF p.702 · 表区1行3 · 32013002",
+      "module": "必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:d88a0e51da9d5bda",
+      "local_code": "32013003",
+      "course": "面向对象程序设计",
+      "credits": 2.5,
+      "suggested_term": "2",
+      "source": "gzmtu25",
+      "locator": "PDF p.702 · 表区1行4 · 32013003",
+      "module": "必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:6ed741b6e74082b8",
+      "local_code": "32013004",
+      "course": "数据结构与算法",
+      "credits": 3.0,
+      "suggested_term": "3",
+      "source": "gzmtu25",
+      "locator": "PDF p.702 · 表区1行5 · 32013004",
+      "module": "必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:26dd824c9e2658a6",
+      "local_code": "32013006",
+      "course": "数据库原理与应用",
+      "credits": 2.5,
+      "suggested_term": "4",
+      "source": "gzmtu25",
+      "locator": "PDF p.702 · 表区1行7 · 32013006",
+      "module": "必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:4671f0c33fcfb755",
+      "local_code": "32013009",
+      "course": "Python语言程序设计",
+      "credits": 2.0,
+      "suggested_term": "4",
+      "source": "gzmtu25",
+      "locator": "PDF p.702 · 表区1行11 · 32013009",
+      "module": "必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:ea7d7bc1f5d3d0f3",
+      "local_code": "32013010",
+      "course": "机器学习及应用",
+      "credits": 3.0,
+      "suggested_term": "5",
+      "source": "gzmtu25",
+      "locator": "PDF p.702 · 表区1行12 · 32013010",
+      "module": "必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:0c6e7ba840f6e53f",
+      "local_code": "32013011",
+      "course": "算法设计与实现",
+      "credits": 2.0,
+      "suggested_term": "5",
+      "source": "gzmtu25",
+      "locator": "PDF p.702 · 表区1行13 · 32013011",
+      "module": "必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:e270451cb5b0eb40",
+      "local_code": "32015001",
+      "course": "程序设计基础课程设计",
+      "credits": 1.0,
+      "suggested_term": "1",
+      "source": "gzmtu25",
+      "locator": "PDF p.705 · 表区1行4 · 32015001",
+      "module": "必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:2e5a4149932cf15b",
+      "local_code": "32015003",
+      "course": "数据结构与算法课程设计",
+      "credits": 1.0,
+      "suggested_term": "3",
+      "source": "gzmtu25",
+      "locator": "PDF p.705 · 表区1行6 · 32015003",
+      "module": "必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:90e51d9afc9af410",
+      "local_code": "32015004",
+      "course": "数据库原理课程设计",
+      "credits": 1.0,
+      "suggested_term": "4",
+      "source": "gzmtu25",
+      "locator": "PDF p.705 · 表区1行7 · 32015004",
+      "module": "必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:bbe9839f4e7c7957",
+      "local_code": "32015006",
+      "course": "机器学习及应用课程设计",
+      "credits": 1.0,
+      "suggested_term": "5",
+      "source": "gzmtu25",
+      "locator": "PDF p.705 · 表区1行9 · 32015006",
+      "module": "必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:1cf3acdf0e709edf",
+      "local_code": "32013017",
+      "course": "云计算与大数据",
+      "credits": 2.0,
+      "suggested_term": "6",
+      "source": "gzmtu25",
+      "locator": "PDF p.703 · 表区1行8 · 32013017",
+      "module": "选修",
+      "semester": 6
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:1c9cf5821114adf7",
+      "local_code": "32013018",
+      "course": "自然语言处理",
+      "credits": 2.0,
+      "suggested_term": "7",
+      "source": "gzmtu25",
+      "locator": "PDF p.703 · 表区1行9 · 32013018",
+      "module": "选修",
+      "semester": 7
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:293104c617d4b608",
+      "local_code": "32013024",
+      "course": "数据治理与数据安全",
+      "credits": 2.0,
+      "suggested_term": "7",
+      "source": "gzmtu25",
+      "locator": "PDF p.703 · 表区1行15 · 32013024",
+      "module": "选修",
+      "semester": 7
+    },
+    {
+      "plan_id": "gz_plan:080901",
+      "course_id": "gz_course:2a039fdf0f335bbb",
+      "local_code": "32013016",
+      "course": "人工智能A",
+      "credits": 2.0,
+      "suggested_term": "6",
+      "source": "gzmtu25",
+      "locator": "PDF p.703 · 表区1行7 · 32013016",
+      "module": "限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:b4c9abe0d17d4cd3",
+      "local_code": "MATH1201",
+      "course": "高等数学I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 1 · MATH1201",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:f29670876a64dd2b",
+      "local_code": "MATH1203",
+      "course": "数学分析I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 2 · MATH1203",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:d0e384f99fe3c65f",
+      "local_code": "MATH1607H",
+      "course": "数学分析（荣誉）I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 3 · MATH1607H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:597e9dc9854b9192",
+      "local_code": "MATH1202",
+      "course": "高等数学II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 1 · MATH1202",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:c1821d82603f3e0e",
+      "local_code": "MATH1204",
+      "course": "数学分析II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 2 · MATH1204",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:bbf2c4ce4f6612b2",
+      "local_code": "MATH1608H",
+      "course": "数学分析（荣誉）II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 3 · MATH1608H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:e984fe852e8b6b43",
+      "local_code": "MGTS2201",
+      "course": "人工智能与商业分析",
+      "credits": 3.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 13 · 通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础 · 1 · MGTS2201",
+      "module": "通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:88f603201eb3eb40",
+      "local_code": "BUSS1301",
+      "course": "程序设计",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 1 · BUSS1301",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:f066cb11b1ab501b",
+      "local_code": "BUSS2302",
+      "course": "商务统计学",
+      "credits": 2.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 5 · BUSS2302",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:58b70eb4c1c713f3",
+      "local_code": "MATH1205",
+      "course": "线性代数",
+      "credits": 3.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 12 · MATH1205",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:0f77d76ec988ab29",
+      "local_code": "MATH1207",
+      "course": "概率统计",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 13 · MATH1207",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:277cc1f8afcabb2c",
+      "local_code": "BUSS2503",
+      "course": "回归分析",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 3 · BUSS2503",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:b14cf2749b9bdc0a",
+      "local_code": "BUSS2505",
+      "course": "机器学习",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 4 · BUSS2505",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:13da24d0741e234e",
+      "local_code": "BUSS3528",
+      "course": "建模与优化",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 5 · BUSS3528",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:cec3965595779e87",
+      "local_code": "MGTS3401",
+      "course": "数据结构",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 6 · MGTS3401",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:711d9318144129c9",
+      "local_code": "MGTS3501",
+      "course": "数据库原理与系统",
+      "credits": 4.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 7 · MGTS3501",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:d5f0b490d877e948",
+      "local_code": "BUSS2510",
+      "course": "数据采集和可视化",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 6 · BUSS2510",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:ab34b0f8bf24609a",
+      "local_code": "BUSS2519",
+      "course": "人工智能与定价策略",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 11 · BUSS2519",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:2afd9f1b9b824dd6",
+      "local_code": "BUSS2614",
+      "course": "运营数据分析与管理",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 17 · BUSS2614",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:f20594c8316168ae",
+      "local_code": "BUSS3531",
+      "course": "智能商业分析与营销模型",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 34 · BUSS3531",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:b355b6800efe73cb",
+      "local_code": "BUSS3625",
+      "course": "算法分析与设计",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 45 · BUSS3625",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:8ee207dc0535687b",
+      "local_code": "BUSS3627",
+      "course": "随机过程及应用",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 46 · BUSS3627",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:072d400d496eaae0",
+      "local_code": "BUSS3639",
+      "course": "人工智能营销",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 52 · BUSS3639",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:42c4a53f1925b08d",
+      "local_code": "BUSS4605",
+      "course": "算法交易和量化投资",
+      "credits": 2.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 58 · BUSS4605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:af484dbf1dda466e",
+      "local_code": "BUSS6009",
+      "course": "二手数据采集和分析",
+      "credits": 1.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 63 · BUSS6009",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:10b4877b81dbb1bc",
+      "local_code": "BUSS9009",
+      "course": "公司金融实证",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 64 · BUSS9009",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:2faaf2a59a99106d",
+      "local_code": "ECON1501",
+      "course": "金融科技概论",
+      "credits": 2.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 66 · ECON1501",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:953e925cf9176682",
+      "local_code": "ECON2402",
+      "course": "计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 67 · ECON2402",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:7702efa60e1ae173",
+      "local_code": "ECON2403",
+      "course": "中级宏观经济学",
+      "credits": 3.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 68 · ECON2403",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:0160d33aa836eddb",
+      "local_code": "ECON2404",
+      "course": "中级微观经济学",
+      "credits": 4.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 69 · ECON2404",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:6bc60d01778c687f",
+      "local_code": "ECON2607",
+      "course": "经济优化方法",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 78 · ECON2607",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:de42b23d5c50800c",
+      "local_code": "ECON3501",
+      "course": "公司金融学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 80 · ECON3501",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:940191e3a623444e",
+      "local_code": "ECON3509",
+      "course": "金融工程学",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 85 · ECON3509",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:ad900609f2b861f5",
+      "local_code": "ECON3510",
+      "course": "金融计量",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 86 · ECON3510",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:594a35364aaae157",
+      "local_code": "ECON3514",
+      "course": "应用计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 88 · ECON3514",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:277d8206d080c5e5",
+      "local_code": "ECON3515",
+      "course": "证券投资分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 89 · ECON3515",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:63451ac30912ae90",
+      "local_code": "ECON3516",
+      "course": "信用风险计量",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 90 · ECON3516",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:dbbc8e04ce704826",
+      "local_code": "ECON3605",
+      "course": "国际投资学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 94 · ECON3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:589e0b125e89447b",
+      "local_code": "ECON3620",
+      "course": "宏观经济政策分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 106 · ECON3620",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:4dcf2a3235cf03ee",
+      "local_code": "ECON6002",
+      "course": "高级计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 112 · ECON6002",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:834af7f641bc7be6",
+      "local_code": "ECON7001",
+      "course": "高级宏观经济学（一）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 113 · ECON7001",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:22741d1549455dd8",
+      "local_code": "ECON7002",
+      "course": "高阶概率统计方法",
+      "credits": 2.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 114 · ECON7002",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:a120b3dcaa6d94a8",
+      "local_code": "ECON7004",
+      "course": "高级微观经济学（一）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 115 · ECON7004",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:6c94009235613962",
+      "local_code": "ECON7005",
+      "course": "高级微观经济学（二）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 116 · ECON7005",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:8f03488c1143395c",
+      "local_code": "ECON9004",
+      "course": "高级计量经济学（时间序列）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 117 · ECON9004",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:bc67b72e26fa44ea",
+      "local_code": "MATH3605",
+      "course": "实变函数",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 119 · MATH3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:e9c277df97892dcc",
+      "local_code": "MGTS3601",
+      "course": "图数据分析及商务应用",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 120 · MGTS3601",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:3f05c5713fbc9324",
+      "local_code": "MGTS3602",
+      "course": "工业互联网中的大数据管理与分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 121 · MGTS3602",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:56ba1f72dcb72594",
+      "local_code": "MGTS3603",
+      "course": "深度学习",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 122 · MGTS3603",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:b8818cdc6b931aad",
+      "local_code": "MGTS3604",
+      "course": "生成式人工智能及编程实践",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 123 · MGTS3604",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:d0e0ddf3c49e8bbb",
+      "local_code": "MGTS3605",
+      "course": "文本分析与大模型",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 124 · MGTS3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:001",
+      "course_id": "sjtu_course:43cea72227f0b5ef",
+      "local_code": "MGTS6001",
+      "course": "多元统计分析",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-001",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 125 · MGTS6001",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:b4c9abe0d17d4cd3",
+      "local_code": "MATH1201",
+      "course": "高等数学I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 1 · MATH1201",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:f29670876a64dd2b",
+      "local_code": "MATH1203",
+      "course": "数学分析I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 2 · MATH1203",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:d0e384f99fe3c65f",
+      "local_code": "MATH1607H",
+      "course": "数学分析（荣誉）I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 3 · MATH1607H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:597e9dc9854b9192",
+      "local_code": "MATH1202",
+      "course": "高等数学II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 1 · MATH1202",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:c1821d82603f3e0e",
+      "local_code": "MATH1204",
+      "course": "数学分析II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 2 · MATH1204",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:bbf2c4ce4f6612b2",
+      "local_code": "MATH1608H",
+      "course": "数学分析（荣誉）II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 3 · MATH1608H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:e984fe852e8b6b43",
+      "local_code": "MGTS2201",
+      "course": "人工智能与商业分析",
+      "credits": 3.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 13 · 通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础 · 1 · MGTS2201",
+      "module": "通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:88f603201eb3eb40",
+      "local_code": "BUSS1301",
+      "course": "程序设计",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 1 · BUSS1301",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:f066cb11b1ab501b",
+      "local_code": "BUSS2302",
+      "course": "商务统计学",
+      "credits": 2.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 5 · BUSS2302",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:58b70eb4c1c713f3",
+      "local_code": "MATH1205",
+      "course": "线性代数",
+      "credits": 3.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 12 · MATH1205",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:0f77d76ec988ab29",
+      "local_code": "MATH1207",
+      "course": "概率统计",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 13 · MATH1207",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:953e925cf9176682",
+      "local_code": "ECON2402",
+      "course": "计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 1 · ECON2402",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:7702efa60e1ae173",
+      "local_code": "ECON2403",
+      "course": "中级宏观经济学",
+      "credits": 3.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 2 · ECON2403",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:0160d33aa836eddb",
+      "local_code": "ECON2404",
+      "course": "中级微观经济学",
+      "credits": 4.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 3 · ECON2404",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:de42b23d5c50800c",
+      "local_code": "ECON3501",
+      "course": "公司金融学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 25 · 专业教育课程 / 专业核心类 / 专业限选课 · 1 · ECON3501",
+      "module": "专业教育课程 / 专业核心类 / 专业限选课",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:940191e3a623444e",
+      "local_code": "ECON3509",
+      "course": "金融工程学",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 25 · 专业教育课程 / 专业核心类 / 专业限选课 · 3 · ECON3509",
+      "module": "专业教育课程 / 专业核心类 / 专业限选课",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:ad900609f2b861f5",
+      "local_code": "ECON3510",
+      "course": "金融计量",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 25 · 专业教育课程 / 专业核心类 / 专业限选课 · 4 · ECON3510",
+      "module": "专业教育课程 / 专业核心类 / 专业限选课",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:277d8206d080c5e5",
+      "local_code": "ECON3515",
+      "course": "证券投资分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 25 · 专业教育课程 / 专业核心类 / 专业限选课 · 6 · ECON3515",
+      "module": "专业教育课程 / 专业核心类 / 专业限选课",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:277cc1f8afcabb2c",
+      "local_code": "BUSS2503",
+      "course": "回归分析",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 6 · BUSS2503",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:b14cf2749b9bdc0a",
+      "local_code": "BUSS2505",
+      "course": "机器学习",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 7 · BUSS2505",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:d5f0b490d877e948",
+      "local_code": "BUSS2510",
+      "course": "数据采集和可视化",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 10 · BUSS2510",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:ab34b0f8bf24609a",
+      "local_code": "BUSS2519",
+      "course": "人工智能与定价策略",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 15 · BUSS2519",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:2afd9f1b9b824dd6",
+      "local_code": "BUSS2614",
+      "course": "运营数据分析与管理",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 21 · BUSS2614",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:13da24d0741e234e",
+      "local_code": "BUSS3528",
+      "course": "建模与优化",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 36 · BUSS3528",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:f20594c8316168ae",
+      "local_code": "BUSS3531",
+      "course": "智能商业分析与营销模型",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 39 · BUSS3531",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:b355b6800efe73cb",
+      "local_code": "BUSS3625",
+      "course": "算法分析与设计",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 50 · BUSS3625",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:8ee207dc0535687b",
+      "local_code": "BUSS3627",
+      "course": "随机过程及应用",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 51 · BUSS3627",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:072d400d496eaae0",
+      "local_code": "BUSS3639",
+      "course": "人工智能营销",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 57 · BUSS3639",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:42c4a53f1925b08d",
+      "local_code": "BUSS4605",
+      "course": "算法交易和量化投资",
+      "credits": 2.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 63 · BUSS4605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:af484dbf1dda466e",
+      "local_code": "BUSS6009",
+      "course": "二手数据采集和分析",
+      "credits": 1.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 68 · BUSS6009",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:10b4877b81dbb1bc",
+      "local_code": "BUSS9009",
+      "course": "公司金融实证",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 69 · BUSS9009",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:2faaf2a59a99106d",
+      "local_code": "ECON1501",
+      "course": "金融科技概论",
+      "credits": 2.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 71 · ECON1501",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:6bc60d01778c687f",
+      "local_code": "ECON2607",
+      "course": "经济优化方法",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 78 · ECON2607",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:594a35364aaae157",
+      "local_code": "ECON3514",
+      "course": "应用计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 83 · ECON3514",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:63451ac30912ae90",
+      "local_code": "ECON3516",
+      "course": "信用风险计量",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 84 · ECON3516",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:dbbc8e04ce704826",
+      "local_code": "ECON3605",
+      "course": "国际投资学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 88 · ECON3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:589e0b125e89447b",
+      "local_code": "ECON3620",
+      "course": "宏观经济政策分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 100 · ECON3620",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:4dcf2a3235cf03ee",
+      "local_code": "ECON6002",
+      "course": "高级计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 106 · ECON6002",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:834af7f641bc7be6",
+      "local_code": "ECON7001",
+      "course": "高级宏观经济学（一）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 107 · ECON7001",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:22741d1549455dd8",
+      "local_code": "ECON7002",
+      "course": "高阶概率统计方法",
+      "credits": 2.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 108 · ECON7002",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:a120b3dcaa6d94a8",
+      "local_code": "ECON7004",
+      "course": "高级微观经济学（一）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 109 · ECON7004",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:6c94009235613962",
+      "local_code": "ECON7005",
+      "course": "高级微观经济学（二）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 110 · ECON7005",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:8f03488c1143395c",
+      "local_code": "ECON9004",
+      "course": "高级计量经济学（时间序列）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 111 · ECON9004",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:bc67b72e26fa44ea",
+      "local_code": "MATH3605",
+      "course": "实变函数",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 113 · MATH3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:cec3965595779e87",
+      "local_code": "MGTS3401",
+      "course": "数据结构",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 114 · MGTS3401",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:711d9318144129c9",
+      "local_code": "MGTS3501",
+      "course": "数据库原理与系统",
+      "credits": 4.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 115 · MGTS3501",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:e9c277df97892dcc",
+      "local_code": "MGTS3601",
+      "course": "图数据分析及商务应用",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 116 · MGTS3601",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:3f05c5713fbc9324",
+      "local_code": "MGTS3602",
+      "course": "工业互联网中的大数据管理与分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 117 · MGTS3602",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:56ba1f72dcb72594",
+      "local_code": "MGTS3603",
+      "course": "深度学习",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 118 · MGTS3603",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:b8818cdc6b931aad",
+      "local_code": "MGTS3604",
+      "course": "生成式人工智能及编程实践",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 119 · MGTS3604",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:d0e0ddf3c49e8bbb",
+      "local_code": "MGTS3605",
+      "course": "文本分析与大模型",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 120 · MGTS3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:004",
+      "course_id": "sjtu_course:43cea72227f0b5ef",
+      "local_code": "MGTS6001",
+      "course": "多元统计分析",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-004",
+      "locator": "模块 27 · 专业教育课程 / 专业选修类 / 限选 · 121 · MGTS6001",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:b4c9abe0d17d4cd3",
+      "local_code": "MATH1201",
+      "course": "高等数学I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 1 · MATH1201",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:f29670876a64dd2b",
+      "local_code": "MATH1203",
+      "course": "数学分析I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 2 · MATH1203",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:d0e384f99fe3c65f",
+      "local_code": "MATH1607H",
+      "course": "数学分析（荣誉）I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 3 · MATH1607H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:597e9dc9854b9192",
+      "local_code": "MATH1202",
+      "course": "高等数学II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 1 · MATH1202",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:c1821d82603f3e0e",
+      "local_code": "MATH1204",
+      "course": "数学分析II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 2 · MATH1204",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:bbf2c4ce4f6612b2",
+      "local_code": "MATH1608H",
+      "course": "数学分析（荣誉）II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 3 · MATH1608H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:e984fe852e8b6b43",
+      "local_code": "MGTS2201",
+      "course": "人工智能与商业分析",
+      "credits": 3.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 13 · 通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础 · 1 · MGTS2201",
+      "module": "通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:88f603201eb3eb40",
+      "local_code": "BUSS1301",
+      "course": "程序设计",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 1 · BUSS1301",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:f066cb11b1ab501b",
+      "local_code": "BUSS2302",
+      "course": "商务统计学",
+      "credits": 2.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 5 · BUSS2302",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:58b70eb4c1c713f3",
+      "local_code": "MATH1205",
+      "course": "线性代数",
+      "credits": 3.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 12 · MATH1205",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:0f77d76ec988ab29",
+      "local_code": "MATH1207",
+      "course": "概率统计",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 22 · 专业教育课程 / 专业基础类 / 必修 · 13 · MATH1207",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:953e925cf9176682",
+      "local_code": "ECON2402",
+      "course": "计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 1 · ECON2402",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:7702efa60e1ae173",
+      "local_code": "ECON2403",
+      "course": "中级宏观经济学",
+      "credits": 3.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 2 · ECON2403",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:0160d33aa836eddb",
+      "local_code": "ECON2404",
+      "course": "中级微观经济学",
+      "credits": 4.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 3 · ECON2404",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:594a35364aaae157",
+      "local_code": "ECON3514",
+      "course": "应用计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 24 · 专业教育课程 / 专业核心类 / 必修 · 5 · ECON3514",
+      "module": "专业教育课程 / 专业核心类 / 必修",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:277cc1f8afcabb2c",
+      "local_code": "BUSS2503",
+      "course": "回归分析",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 6 · BUSS2503",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:b14cf2749b9bdc0a",
+      "local_code": "BUSS2505",
+      "course": "机器学习",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 7 · BUSS2505",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:d5f0b490d877e948",
+      "local_code": "BUSS2510",
+      "course": "数据采集和可视化",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 10 · BUSS2510",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:ab34b0f8bf24609a",
+      "local_code": "BUSS2519",
+      "course": "人工智能与定价策略",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 15 · BUSS2519",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:2afd9f1b9b824dd6",
+      "local_code": "BUSS2614",
+      "course": "运营数据分析与管理",
+      "credits": 2.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 21 · BUSS2614",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:13da24d0741e234e",
+      "local_code": "BUSS3528",
+      "course": "建模与优化",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 36 · BUSS3528",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:f20594c8316168ae",
+      "local_code": "BUSS3531",
+      "course": "智能商业分析与营销模型",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 39 · BUSS3531",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:b355b6800efe73cb",
+      "local_code": "BUSS3625",
+      "course": "算法分析与设计",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 50 · BUSS3625",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:8ee207dc0535687b",
+      "local_code": "BUSS3627",
+      "course": "随机过程及应用",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 51 · BUSS3627",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:072d400d496eaae0",
+      "local_code": "BUSS3639",
+      "course": "人工智能营销",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 57 · BUSS3639",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:42c4a53f1925b08d",
+      "local_code": "BUSS4605",
+      "course": "算法交易和量化投资",
+      "credits": 2.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 63 · BUSS4605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:af484dbf1dda466e",
+      "local_code": "BUSS6009",
+      "course": "二手数据采集和分析",
+      "credits": 1.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 68 · BUSS6009",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:10b4877b81dbb1bc",
+      "local_code": "BUSS9009",
+      "course": "公司金融实证",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 69 · BUSS9009",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:2faaf2a59a99106d",
+      "local_code": "ECON1501",
+      "course": "金融科技概论",
+      "credits": 2.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 71 · ECON1501",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:6bc60d01778c687f",
+      "local_code": "ECON2607",
+      "course": "经济优化方法",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 79 · ECON2607",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:de42b23d5c50800c",
+      "local_code": "ECON3501",
+      "course": "公司金融学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 81 · ECON3501",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:940191e3a623444e",
+      "local_code": "ECON3509",
+      "course": "金融工程学",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 86 · ECON3509",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:ad900609f2b861f5",
+      "local_code": "ECON3510",
+      "course": "金融计量",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 87 · ECON3510",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:277d8206d080c5e5",
+      "local_code": "ECON3515",
+      "course": "证券投资分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 89 · ECON3515",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:63451ac30912ae90",
+      "local_code": "ECON3516",
+      "course": "信用风险计量",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 90 · ECON3516",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:dbbc8e04ce704826",
+      "local_code": "ECON3605",
+      "course": "国际投资学",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 94 · ECON3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:589e0b125e89447b",
+      "local_code": "ECON3620",
+      "course": "宏观经济政策分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 106 · ECON3620",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:4dcf2a3235cf03ee",
+      "local_code": "ECON6002",
+      "course": "高级计量经济学",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 112 · ECON6002",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:834af7f641bc7be6",
+      "local_code": "ECON7001",
+      "course": "高级宏观经济学（一）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 113 · ECON7001",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:22741d1549455dd8",
+      "local_code": "ECON7002",
+      "course": "高阶概率统计方法",
+      "credits": 2.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 114 · ECON7002",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:a120b3dcaa6d94a8",
+      "local_code": "ECON7004",
+      "course": "高级微观经济学（一）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 115 · ECON7004",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:6c94009235613962",
+      "local_code": "ECON7005",
+      "course": "高级微观经济学（二）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 116 · ECON7005",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 8
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:8f03488c1143395c",
+      "local_code": "ECON9004",
+      "course": "高级计量经济学（时间序列）",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 117 · ECON9004",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:bc67b72e26fa44ea",
+      "local_code": "MATH3605",
+      "course": "实变函数",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 119 · MATH3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:cec3965595779e87",
+      "local_code": "MGTS3401",
+      "course": "数据结构",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 120 · MGTS3401",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:711d9318144129c9",
+      "local_code": "MGTS3501",
+      "course": "数据库原理与系统",
+      "credits": 4.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 121 · MGTS3501",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:e9c277df97892dcc",
+      "local_code": "MGTS3601",
+      "course": "图数据分析及商务应用",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 122 · MGTS3601",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:3f05c5713fbc9324",
+      "local_code": "MGTS3602",
+      "course": "工业互联网中的大数据管理与分析",
+      "credits": 2.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 123 · MGTS3602",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:56ba1f72dcb72594",
+      "local_code": "MGTS3603",
+      "course": "深度学习",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 124 · MGTS3603",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:b8818cdc6b931aad",
+      "local_code": "MGTS3604",
+      "course": "生成式人工智能及编程实践",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 125 · MGTS3604",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:d0e0ddf3c49e8bbb",
+      "local_code": "MGTS3605",
+      "course": "文本分析与大模型",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 126 · MGTS3605",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:008",
+      "course_id": "sjtu_course:43cea72227f0b5ef",
+      "local_code": "MGTS6001",
+      "course": "多元统计分析",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-008",
+      "locator": "模块 26 · 专业教育课程 / 专业选修类 / 限选 · 127 · MGTS6001",
+      "module": "专业教育课程 / 专业选修类 / 限选",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:b4c9abe0d17d4cd3",
+      "local_code": "MATH1201",
+      "course": "高等数学I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 1 · MATH1201",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:f29670876a64dd2b",
+      "local_code": "MATH1203",
+      "course": "数学分析I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 2 · MATH1203",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:d0e384f99fe3c65f",
+      "local_code": "MATH1607H",
+      "course": "数学分析（荣誉）I",
+      "credits": 6.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 10 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学一 · 3 · MATH1607H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学一",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:597e9dc9854b9192",
+      "local_code": "MATH1202",
+      "course": "高等数学II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 1 · MATH1202",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:c1821d82603f3e0e",
+      "local_code": "MATH1204",
+      "course": "数学分析II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 2 · MATH1204",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:bbf2c4ce4f6612b2",
+      "local_code": "MATH1608H",
+      "course": "数学分析（荣誉）II",
+      "credits": 4.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 11 · 通识教育课程 / 公共课程类 / 高等数学类 / 数学二 · 3 · MATH1608H",
+      "module": "通识教育课程 / 公共课程类 / 高等数学类 / 数学二",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:b3b83057ef2937c9",
+      "local_code": "CS3317",
+      "course": "人工智能（B类）",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 17 · 通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础 · 1 · CS3317",
+      "module": "通识教育课程 / 公共课程类 / 计算机类 / 人工智能基础",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:52e2d80bcb883ce8",
+      "local_code": "CS1501",
+      "course": "程序设计思想与方法（C++）",
+      "credits": 4.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 18 · 通识教育课程 / 公共课程类 / 计算机类 / 程序设计类 · 1 · CS1501",
+      "module": "通识教育课程 / 公共课程类 / 计算机类 / 程序设计类",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:cb3d0cb4faa455a1",
+      "local_code": "CS0501",
+      "course": "数据结构",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 19 · 通识教育课程 / 公共课程类 / 计算机类 / 数据结构类 · 1 · CS0501",
+      "module": "通识教育课程 / 公共课程类 / 计算机类 / 数据结构类",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:0ee4c6e4203e73bc",
+      "local_code": "CS2501",
+      "course": "离散数学",
+      "credits": 3.0,
+      "suggested_term": "第1学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 28 · 专业教育课程 / 专业基础类 / 必修 · 1 · CS2501",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 2
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:58b70eb4c1c713f3",
+      "local_code": "MATH1205",
+      "course": "线性代数",
+      "credits": 3.0,
+      "suggested_term": "第1学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 28 · 专业教育课程 / 专业基础类 / 必修 · 4 · MATH1205",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 1
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:0f77d76ec988ab29",
+      "local_code": "MATH1207",
+      "course": "概率统计",
+      "credits": 3.0,
+      "suggested_term": "第2学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 28 · 专业教育课程 / 专业基础类 / 必修 · 5 · MATH1207",
+      "module": "专业教育课程 / 专业基础类 / 必修",
+      "semester": 3
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:06d7923baf6626d8",
+      "local_code": "CS2308",
+      "course": "算法与复杂性",
+      "credits": 3.0,
+      "suggested_term": "第2学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 30 · 专业教育课程 / 专业核心类 / 专业必修类 · 4 · CS2308",
+      "module": "专业教育课程 / 专业核心类 / 专业必修类",
+      "semester": 4
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:bdc78a7661b304a1",
+      "local_code": "CS3308",
+      "course": "机器学习",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 34 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业基础类 · 2 · CS3308",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业基础类",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:6d7cfda362aa45ce",
+      "local_code": "CS3319",
+      "course": "数据科学基础",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 35 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类 · 2 · CS3319",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:d73d453b32042413",
+      "local_code": "CS3320",
+      "course": "数据可视化与可视分析",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 35 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类 · 3 · CS3320",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:7063305948991538",
+      "local_code": "CS3322",
+      "course": "数据库原理",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 35 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类 · 4 · CS3322",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:c333ae8f595dcd35",
+      "local_code": "CS3341",
+      "course": "高等算法",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 35 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类 · 9 · CS3341",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业扩展类",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:2dd41d30f774b33c",
+      "local_code": "CS3301",
+      "course": "GPU计算及深度学习",
+      "credits": 3.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 36 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类 · 1 · CS3301",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:1e2fb2fb30ab49b8",
+      "local_code": "CS3321",
+      "course": "数据库技术",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 36 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类 · 3 · CS3321",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:45230755b7b019d4",
+      "local_code": "CS4302",
+      "course": "并行与分布式程序设计",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 36 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类 · 8 · CS4302",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:b93177985ed21ae0",
+      "local_code": "CS4303",
+      "course": "大数据处理",
+      "credits": 3.0,
+      "suggested_term": "第4学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 36 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类 · 9 · CS4303",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类",
+      "semester": 7
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:26657d73b8bfe6aa",
+      "local_code": "CS4314",
+      "course": "自然语言处理",
+      "credits": 3.0,
+      "suggested_term": "第3学年 秋季",
+      "source": "sjtu26-091",
+      "locator": "模块 36 · 专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类 · 12 · CS4314",
+      "module": "专业教育课程 / 专业选修类 / 基础选修课 / 专业任选类",
+      "semester": 5
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:914ed95f49a2b78a",
+      "local_code": "CS3348",
+      "course": "大模型数据实践",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 37 · 专业教育课程 / 专业选修类 / 实践选修类 · 2 · CS3348",
+      "module": "专业教育课程 / 专业选修类 / 实践选修类",
+      "semester": 6
+    },
+    {
+      "plan_id": "sjtu_plan:091",
+      "course_id": "sjtu_course:dfa311df970e78d6",
+      "local_code": "CS3350",
+      "course": "智算数据中心网络实践",
+      "credits": 2.0,
+      "suggested_term": "第3学年 春季",
+      "source": "sjtu26-091",
+      "locator": "模块 37 · 专业教育课程 / 专业选修类 / 实践选修类 · 4 · CS3350",
+      "module": "专业教育课程 / 专业选修类 / 实践选修类",
+      "semester": 6
+    }
+  ],
+  "abilities": [
+    {
+      "id": "skill:C01",
+      "strand": "算法与数据处理",
+      "name": "跟踪顺序执行",
+      "reference_term": "顺序",
+      "track": "义务教育",
+      "source": "comp-13",
+      "locator": "PDF p.35 · 顺序"
+    },
+    {
+      "id": "skill:C02",
+      "strand": "算法与数据处理",
+      "name": "判断分支边界",
+      "reference_term": "分支",
+      "track": "义务教育",
+      "source": "comp-13",
+      "locator": "PDF p.35 · 分支"
+    },
+    {
+      "id": "skill:C03",
+      "strand": "算法与数据处理",
+      "name": "跟踪固定次数的循环",
+      "reference_term": "循环",
+      "track": "义务教育",
+      "source": "comp-13",
+      "locator": "PDF p.35 · 循环"
+    },
+    {
+      "id": "skill:C07",
+      "strand": "算法与数据处理",
+      "name": "解释折半查找的前提",
+      "reference_term": "查找",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "11.普通高中信息技术课程标准（2017年版2020年修订）.pdf · PDF p.27 · 查找"
+    },
+    {
+      "id": "skill:C08",
+      "strand": "算法与数据处理",
+      "name": "比较查找算法的最坏情况",
+      "reference_term": "数据结构与算法",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.332 · 数据结构与算法"
+    },
+    {
+      "id": "skill:D01",
+      "strand": "数据与概率",
+      "name": "把问题改成可核对的计数规则",
+      "reference_term": "数据收集",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.45 · 数据收集"
+    },
+    {
+      "id": "skill:D05",
+      "strand": "数据与概率",
+      "name": "识别样本遗漏的群体",
+      "reference_term": "样本",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.81 · 样本"
+    },
+    {
+      "id": "skill:D06",
+      "strand": "数据与概率",
+      "name": "从实际次数报告频率",
+      "reference_term": "频率",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.82 · 频率"
+    },
+    {
+      "id": "skill:D07",
+      "strand": "数据与概率",
+      "name": "用可能发生和一定发生描述摸球",
+      "reference_term": "可能性",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.47 · 可能性"
+    },
+    {
+      "id": "skill:D08",
+      "strand": "数据与概率",
+      "name": "用树状图枚举无放回结果",
+      "reference_term": "树状图",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.82 · 树状图"
+    },
+    {
+      "id": "skill:D09",
+      "strand": "数据与概率",
+      "name": "根据已知结果缩小样本空间",
+      "reference_term": "条件概率",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.55 · 条件概率"
+    },
+    {
+      "id": "skill:D10",
+      "strand": "数据与概率",
+      "name": "区分互斥与独立",
+      "reference_term": "独立性",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.39 · 独立性"
+    },
+    {
+      "id": "skill:D11",
+      "strand": "数据与概率",
+      "name": "判断放回条件能否支持二项分布",
+      "reference_term": "二项分布",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.55 · 二项分布"
+    },
+    {
+      "id": "skill:D12",
+      "strand": "数据与概率",
+      "name": "按调查设计把分层结果合回总体",
+      "reference_term": "分层随机抽样",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.40 · 分层随机抽样"
+    },
+    {
+      "id": "skill:D14",
+      "strand": "数据与概率",
+      "name": "由不同条件下的概率反推来源",
+      "reference_term": "概率论",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.113 · 概率论"
+    },
+    {
+      "id": "skill:D15",
+      "strand": "数据与概率",
+      "name": "核对非参数自助抽样的样本单位",
+      "reference_term": "重抽样方法",
+      "track": "研究生教育",
+      "source": "guide-cc-0",
+      "locator": "附件1-1.学术学位研究生核心课程指南(一).pdf · PDF p.639 · 课程内容 · 5. · y=369"
+    },
+    {
+      "id": "skill:D16",
+      "strand": "数据与概率",
+      "name": "判断给定信息后的条件期望",
+      "reference_term": "条件期望与条件概率",
+      "track": "研究生教育",
+      "source": "guide-cc-0",
+      "locator": "附件1-1.学术学位研究生核心课程指南(一).pdf · PDF p.641 · 课程内容 · 5. · y=306"
+    },
+    {
+      "id": "skill:E01",
+      "strand": "一元一次方程及基础",
+      "name": "把等量分组写成乘法",
+      "reference_term": "乘法",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.25 · 乘法"
+    },
+    {
+      "id": "skill:E02",
+      "strand": "一元一次方程及基础",
+      "name": "用除法还原每组数量",
+      "reference_term": "除法",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.25 · 除法"
+    },
+    {
+      "id": "skill:E03",
+      "strand": "一元一次方程及基础",
+      "name": "用字母写数量关系",
+      "reference_term": "用字母表示",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.31 · 用字母表示"
+    },
+    {
+      "id": "skill:E04",
+      "strand": "一元一次方程及基础",
+      "name": "用分配律拆分乘积",
+      "reference_term": "乘法对加法的分配律",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.28 · 乘法对加法的分配律"
+    },
+    {
+      "id": "skill:E05",
+      "strand": "一元一次方程及基础",
+      "name": "识别使等式不变的操作",
+      "reference_term": "等式的基本性质",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.31 · 等式的基本性质"
+    },
+    {
+      "id": "skill:E06",
+      "strand": "一元一次方程及基础",
+      "name": "计算带负号的和",
+      "reference_term": "负数",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.61 · 负数"
+    },
+    {
+      "id": "skill:E09",
+      "strand": "一元一次方程及基础",
+      "name": "解释方程中的未知量",
+      "reference_term": "方程的意义",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.63 · 方程的意义"
+    },
+    {
+      "id": "skill:E11",
+      "strand": "一元一次方程及基础",
+      "name": "用同加同减隔离未知量",
+      "reference_term": "等式的基本性质",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.63 · 等式的基本性质"
+    },
+    {
+      "id": "skill:E12",
+      "strand": "一元一次方程及基础",
+      "name": "用同除非零数去掉系数",
+      "reference_term": "等式的基本性质",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.63 · 等式的基本性质"
+    },
+    {
+      "id": "skill:E15",
+      "strand": "一元一次方程及基础",
+      "name": "正因数乘括号内各项",
+      "reference_term": "去括号",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.62 · 去括号"
+    },
+    {
+      "id": "skill:E18",
+      "strand": "一元一次方程及基础",
+      "name": "两步解一次方程",
+      "reference_term": "一元一次方程",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.63 · 一元一次方程"
+    },
+    {
+      "id": "skill:G01",
+      "strand": "平面几何与向量",
+      "name": "根据边和角辨认正方形",
+      "reference_term": "正方形",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.35 · 正方形"
+    },
+    {
+      "id": "skill:G03",
+      "strand": "平面几何与向量",
+      "name": "从铺满求面积",
+      "reference_term": "面积",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.36 · 面积"
+    },
+    {
+      "id": "skill:G06",
+      "strand": "平面几何与向量",
+      "name": "识别任意平移保持的量",
+      "reference_term": "平移",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.40 · 平移"
+    },
+    {
+      "id": "skill:G07",
+      "strand": "平面几何与向量",
+      "name": "将平移写成坐标变化",
+      "reference_term": "平移",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.77 · 平移"
+    },
+    {
+      "id": "skill:G10",
+      "strand": "平面几何与向量",
+      "name": "用数量积求两点距离",
+      "reference_term": "平面向量的数量积",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.34 · 平面向量的数量积"
+    },
+    {
+      "id": "skill:G14",
+      "strand": "平面几何与向量",
+      "name": "判定变换哪些方向保持长度",
+      "reference_term": "高等代数",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.116 · 高等代数"
+    },
+    {
+      "id": "skill:G15",
+      "strand": "平面几何与向量",
+      "name": "从正交分解解释投影误差",
+      "reference_term": "高等代数",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.116 · 高等代数"
+    },
+    {
+      "id": "skill:L01",
+      "strand": "回归与最小二乘",
+      "name": "从总量计算平均数",
+      "reference_term": "平均数",
+      "track": "义务教育",
+      "source": "comp-04",
+      "locator": "PDF p.45 · 平均数"
+    },
+    {
+      "id": "skill:L02",
+      "strand": "回归与最小二乘",
+      "name": "求出相对平均数的偏差",
+      "reference_term": "平均数",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.40 · 平均数"
+    },
+    {
+      "id": "skill:L03",
+      "strand": "回归与最小二乘",
+      "name": "从两点计算直线斜率",
+      "reference_term": "斜率",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.51 · 斜率"
+    },
+    {
+      "id": "skill:L04",
+      "strand": "回归与最小二乘",
+      "name": "把自变量代入含截距的模型",
+      "reference_term": "一元线性回归模型",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.56 · 一元线性回归模型"
+    },
+    {
+      "id": "skill:L05",
+      "strand": "回归与最小二乘",
+      "name": "按指定符号计算残差",
+      "reference_term": "一元线性回归模型",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.56 · 一元线性回归模型"
+    },
+    {
+      "id": "skill:L06",
+      "strand": "回归与最小二乘",
+      "name": "计算残差平方和",
+      "reference_term": "最小二乘原理",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.56 · 最小二乘原理"
+    },
+    {
+      "id": "skill:L07",
+      "strand": "回归与最小二乘",
+      "name": "写出过原点模型的目标函数",
+      "reference_term": "最小二乘估计方法",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.56 · 最小二乘估计方法"
+    },
+    {
+      "id": "skill:L08",
+      "strand": "回归与最小二乘",
+      "name": "对二次目标求导",
+      "reference_term": "导数运算",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.47 · 导数运算"
+    },
+    {
+      "id": "skill:L09",
+      "strand": "回归与最小二乘",
+      "name": "区分驻点与最小值点",
+      "reference_term": "极值",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.47 · 极值"
+    },
+    {
+      "id": "skill:L10",
+      "strand": "回归与最小二乘",
+      "name": "用求导法求过原点回归系数",
+      "reference_term": "最小二乘估计方法",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.56 · 最小二乘估计方法"
+    },
+    {
+      "id": "skill:L11",
+      "strand": "回归与最小二乘",
+      "name": "计算两个向量的数量积",
+      "reference_term": "平面向量的数量积",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.34 · 平面向量的数量积"
+    },
+    {
+      "id": "skill:L12",
+      "strand": "回归与最小二乘",
+      "name": "用数量积判定垂直",
+      "reference_term": "垂直",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.34 · 垂直"
+    },
+    {
+      "id": "skill:L13",
+      "strand": "回归与最小二乘",
+      "name": "区分投影系数与投影向量",
+      "reference_term": "投影向量",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.34 · 投影向量"
+    },
+    {
+      "id": "skill:L14",
+      "strand": "回归与最小二乘",
+      "name": "用投影法求过原点回归系数",
+      "reference_term": "一元回归分析",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.267 · 一元回归分析"
+    },
+    {
+      "id": "skill:L15",
+      "strand": "回归与最小二乘",
+      "name": "验证最优拟合的残差正交",
+      "reference_term": "一元回归分析",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.267 · 一元回归分析"
+    },
+    {
+      "id": "skill:L16",
+      "strand": "回归与最小二乘",
+      "name": "用配方法求过原点回归系数",
+      "reference_term": "最小二乘估计方法",
+      "track": "普通高中",
+      "source": "high-00",
+      "locator": "3.普通高中数学课程标准（2017年版2020年修订）.pdf · PDF p.56 · 最小二乘估计方法"
+    },
+    {
+      "id": "skill:L17",
+      "strand": "回归与最小二乘",
+      "name": "独立选择方法拟合过原点直线",
+      "reference_term": "一元回归分析",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.267 · 一元回归分析"
+    },
+    {
+      "id": "skill:L18",
+      "strand": "回归与最小二乘",
+      "name": "推导含截距回归的中心化公式",
+      "reference_term": "一元回归分析",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.267 · 一元回归分析"
+    },
+    {
+      "id": "skill:L19",
+      "strand": "回归与最小二乘",
+      "name": "区分有无截距的拟合",
+      "reference_term": "回归分析",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.265 · 回归分析"
+    },
+    {
+      "id": "skill:L20",
+      "strand": "回归与最小二乘",
+      "name": "识别训练误差与泛化误差的区别",
+      "reference_term": "回归分析",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.265 · 回归分析"
+    },
+    {
+      "id": "skill:L21",
+      "strand": "回归与最小二乘",
+      "name": "判断矩阵乘法的维度",
+      "reference_term": "高等代数",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.116 · 高等代数"
+    },
+    {
+      "id": "skill:L22",
+      "strand": "回归与最小二乘",
+      "name": "由方向导数导出正规方程",
+      "reference_term": "普通最小二乘法",
+      "track": "研究生教育",
+      "source": "guide-cc-0",
+      "locator": "附件1-1.学术学位研究生核心课程指南(一).pdf · PDF p.37 · 课程内容 · 第二章 · y=715"
+    },
+    {
+      "id": "skill:L23",
+      "strand": "回归与最小二乘",
+      "name": "由子空间投影导出正规方程",
+      "reference_term": "普通最小二乘法",
+      "track": "研究生教育",
+      "source": "guide-cc-0",
+      "locator": "附件1-1.学术学位研究生核心课程指南(一).pdf · PDF p.37 · 课程内容 · 第二章 · y=715"
+    },
+    {
+      "id": "skill:L24",
+      "strand": "回归与最小二乘",
+      "name": "区分系数唯一性与拟合值唯一性",
+      "reference_term": "多重共线性",
+      "track": "研究生教育",
+      "source": "guide-cc-0",
+      "locator": "附件1-1.学术学位研究生核心课程指南(一).pdf · PDF p.71 · 课程内容 · (2) · y=106"
+    },
+    {
+      "id": "skill:L25",
+      "strand": "回归与最小二乘",
+      "name": "解释何时残差和为零",
+      "reference_term": "多元线性回归模型",
+      "track": "研究生教育",
+      "source": "guide-cc-0",
+      "locator": "附件1-1.学术学位研究生核心课程指南(一).pdf · PDF p.70 · 课程内容 · (1) · y=901"
+    },
+    {
+      "id": "skill:L26",
+      "strand": "回归与最小二乘",
+      "name": "把校准问题转为线性拟合",
+      "reference_term": "数学建模",
+      "track": "普通本科",
+      "source": "ug-req-00",
+      "locator": "PDF p.116 · 数学建模"
+    }
+  ],
+  "routes": [
+    {
+      "route": "route:C02:1",
+      "target": "skill:C02",
+      "prerequisites": [
+        "skill:C01"
+      ]
+    },
+    {
+      "route": "route:C03:1",
+      "target": "skill:C03",
+      "prerequisites": [
+        "skill:C01"
+      ]
+    },
+    {
+      "route": "route:C07:1",
+      "target": "skill:C07",
+      "prerequisites": [
+        "skill:C02"
+      ]
+    },
+    {
+      "route": "route:C08:1",
+      "target": "skill:C08",
+      "prerequisites": [
+        "skill:C03",
+        "skill:C07"
+      ]
+    },
+    {
+      "route": "route:D05:1",
+      "target": "skill:D05",
+      "prerequisites": [
+        "skill:D01"
+      ]
+    },
+    {
+      "route": "route:D06:1",
+      "target": "skill:D06",
+      "prerequisites": [
+        "skill:D01"
+      ]
+    },
+    {
+      "route": "route:D08:1",
+      "target": "skill:D08",
+      "prerequisites": [
+        "skill:D07"
+      ]
+    },
+    {
+      "route": "route:D09:1",
+      "target": "skill:D09",
+      "prerequisites": [
+        "skill:D08"
+      ]
+    },
+    {
+      "route": "route:D10:1",
+      "target": "skill:D10",
+      "prerequisites": [
+        "skill:D09"
+      ]
+    },
+    {
+      "route": "route:D11:1",
+      "target": "skill:D11",
+      "prerequisites": [
+        "skill:D09",
+        "skill:D10"
+      ]
+    },
+    {
+      "route": "route:D12:1",
+      "target": "skill:D12",
+      "prerequisites": [
+        "skill:D05",
+        "skill:D06"
+      ]
+    },
+    {
+      "route": "route:D14:1",
+      "target": "skill:D14",
+      "prerequisites": [
+        "skill:D09",
+        "skill:D12"
+      ]
+    },
+    {
+      "route": "route:D15:1",
+      "target": "skill:D15",
+      "prerequisites": [
+        "skill:D08",
+        "skill:D11"
+      ]
+    },
+    {
+      "route": "route:D16:1",
+      "target": "skill:D16",
+      "prerequisites": [
+        "skill:D10"
+      ]
+    },
+    {
+      "route": "route:D16:2",
+      "target": "skill:D16",
+      "prerequisites": [
+        "skill:D14"
+      ]
+    },
+    {
+      "route": "route:E02:1",
+      "target": "skill:E02",
+      "prerequisites": [
+        "skill:E01"
+      ]
+    },
+    {
+      "route": "route:E04:1",
+      "target": "skill:E04",
+      "prerequisites": [
+        "skill:E01"
+      ]
+    },
+    {
+      "route": "route:E05:1",
+      "target": "skill:E05",
+      "prerequisites": [
+        "skill:E03"
+      ]
+    },
+    {
+      "route": "route:E09:1",
+      "target": "skill:E09",
+      "prerequisites": [
+        "skill:E03"
+      ]
+    },
+    {
+      "route": "route:E11:1",
+      "target": "skill:E11",
+      "prerequisites": [
+        "skill:E05",
+        "skill:E09"
+      ]
+    },
+    {
+      "route": "route:E12:1",
+      "target": "skill:E12",
+      "prerequisites": [
+        "skill:E02",
+        "skill:E09"
+      ]
+    },
+    {
+      "route": "route:E15:1",
+      "target": "skill:E15",
+      "prerequisites": [
+        "skill:E03",
+        "skill:E04"
+      ]
+    },
+    {
+      "route": "route:E18:1",
+      "target": "skill:E18",
+      "prerequisites": [
+        "skill:E11",
+        "skill:E12"
+      ]
+    },
+    {
+      "route": "route:G03:1",
+      "target": "skill:G03",
+      "prerequisites": [
+        "skill:G01"
+      ]
+    },
+    {
+      "route": "route:G06:1",
+      "target": "skill:G06",
+      "prerequisites": [
+        "skill:G03"
+      ]
+    },
+    {
+      "route": "route:G07:1",
+      "target": "skill:G07",
+      "prerequisites": [
+        "skill:G06"
+      ]
+    },
+    {
+      "route": "route:G10:1",
+      "target": "skill:G10",
+      "prerequisites": [
+        "skill:G07"
+      ]
+    },
+    {
+      "route": "route:G14:1",
+      "target": "skill:G14",
+      "prerequisites": [
+        "skill:G10"
+      ]
+    },
+    {
+      "route": "route:G15:1",
+      "target": "skill:G15",
+      "prerequisites": [
+        "skill:G10"
+      ]
+    },
+    {
+      "route": "route:L02:1",
+      "target": "skill:L02",
+      "prerequisites": [
+        "skill:L01",
+        "skill:E06"
+      ]
+    },
+    {
+      "route": "route:L03:1",
+      "target": "skill:L03",
+      "prerequisites": [
+        "skill:E06"
+      ]
+    },
+    {
+      "route": "route:L04:1",
+      "target": "skill:L04",
+      "prerequisites": [
+        "skill:E03"
+      ]
+    },
+    {
+      "route": "route:L05:1",
+      "target": "skill:L05",
+      "prerequisites": [
+        "skill:L04",
+        "skill:E06"
+      ]
+    },
+    {
+      "route": "route:L06:1",
+      "target": "skill:L06",
+      "prerequisites": [
+        "skill:L05"
+      ]
+    },
+    {
+      "route": "route:L07:1",
+      "target": "skill:L07",
+      "prerequisites": [
+        "skill:L04",
+        "skill:L06"
+      ]
+    },
+    {
+      "route": "route:L09:1",
+      "target": "skill:L09",
+      "prerequisites": [
+        "skill:L08"
+      ]
+    },
+    {
+      "route": "route:L10:1",
+      "target": "skill:L10",
+      "prerequisites": [
+        "skill:L07",
+        "skill:L08",
+        "skill:L09",
+        "skill:E18"
+      ]
+    },
+    {
+      "route": "route:L11:1",
+      "target": "skill:L11",
+      "prerequisites": [
+        "skill:E01"
+      ]
+    },
+    {
+      "route": "route:L12:1",
+      "target": "skill:L12",
+      "prerequisites": [
+        "skill:L11"
+      ]
+    },
+    {
+      "route": "route:L13:1",
+      "target": "skill:L13",
+      "prerequisites": [
+        "skill:L11"
+      ]
+    },
+    {
+      "route": "route:L14:1",
+      "target": "skill:L14",
+      "prerequisites": [
+        "skill:L07",
+        "skill:L12",
+        "skill:L13"
+      ]
+    },
+    {
+      "route": "route:L15:1",
+      "target": "skill:L15",
+      "prerequisites": [
+        "skill:L12",
+        "skill:L05"
+      ]
+    },
+    {
+      "route": "route:L16:1",
+      "target": "skill:L16",
+      "prerequisites": [
+        "skill:L07",
+        "skill:E15"
+      ]
+    },
+    {
+      "route": "route:L17:1",
+      "target": "skill:L17",
+      "prerequisites": [
+        "skill:L10"
+      ]
+    },
+    {
+      "route": "route:L17:2",
+      "target": "skill:L17",
+      "prerequisites": [
+        "skill:L14"
+      ]
+    },
+    {
+      "route": "route:L17:3",
+      "target": "skill:L17",
+      "prerequisites": [
+        "skill:L16"
+      ]
+    },
+    {
+      "route": "route:L18:1",
+      "target": "skill:L18",
+      "prerequisites": [
+        "skill:L02",
+        "skill:L07",
+        "skill:L08"
+      ]
+    },
+    {
+      "route": "route:L19:1",
+      "target": "skill:L19",
+      "prerequisites": [
+        "skill:L17",
+        "skill:L18"
+      ]
+    },
+    {
+      "route": "route:L20:1",
+      "target": "skill:L20",
+      "prerequisites": [
+        "skill:L06"
+      ]
+    },
+    {
+      "route": "route:L22:1",
+      "target": "skill:L22",
+      "prerequisites": [
+        "skill:L07",
+        "skill:L08",
+        "skill:L21"
+      ]
+    },
+    {
+      "route": "route:L23:1",
+      "target": "skill:L23",
+      "prerequisites": [
+        "skill:L14",
+        "skill:L15",
+        "skill:L21"
+      ]
+    },
+    {
+      "route": "route:L24:1",
+      "target": "skill:L24",
+      "prerequisites": [
+        "skill:L22"
+      ]
+    },
+    {
+      "route": "route:L24:2",
+      "target": "skill:L24",
+      "prerequisites": [
+        "skill:L23"
+      ]
+    },
+    {
+      "route": "route:L25:1",
+      "target": "skill:L25",
+      "prerequisites": [
+        "skill:L22"
+      ]
+    },
+    {
+      "route": "route:L25:2",
+      "target": "skill:L25",
+      "prerequisites": [
+        "skill:L23"
+      ]
+    },
+    {
+      "route": "route:L26:1",
+      "target": "skill:L26",
+      "prerequisites": [
+        "skill:L04",
+        "skill:L07"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "comp-04",
+      "title": "义务教育数学课程标准（2022年版）",
+      "publisher": "教育部政府门户网站",
+      "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf",
+      "sha256": "1183b95c58a65eaac4c456f2d2b329bbe42f65a6482993edb537e3eaf8baa144",
+      "downloaded_utc": "2026-12-21T09:23:42+00:00"
+    },
+    {
+      "id": "comp-13",
+      "title": "义务教育信息科技课程标准（2022年版）",
+      "publisher": "教育部政府门户网站",
+      "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582361024968.pdf",
+      "sha256": "065f9df22d35da8813508c23782c7853dab3c54e34f552a627f8dd1698fa1e01",
+      "downloaded_utc": "2026-12-21T09:23:36+00:00"
+    },
+    {
+      "id": "guide-cc-0",
+      "title": "附件1.《学术学位研究生核心课程指南》-1.zip",
+      "publisher": "常州大学研究生院（指南公开本）",
+      "url": "https://gs.cczu.edu.cn/_upload/article/files/ee/35/ed3780ab40eb9635361354a40c4c/7902c3af-3f10-4668-9008-622751e5fae2.zip",
+      "sha256": "2074c098da353951e7b04296d980b48a2ba673febeb3392dff3febef01dc2c07",
+      "downloaded_utc": "2026-12-21T09:51:56+00:00"
+    },
+    {
+      "id": "gzmtu25",
+      "title": "广州航海学院本科专业人才培养方案（2025版）",
+      "publisher": "www.gzmtu.edu.cn",
+      "url": "https://www.gzmtu.edu.cn/__local/F/D5/40/E2410399D96D861C98EF74FF98D_8458229A_E8CF5F.pdf",
+      "sha256": "bb305af0947403a6fc7442174602850d1ac6d600d514ea06264ed430e25703cb",
+      "downloaded_utc": "2026-12-21T15:29:05+00:00"
+    },
+    {
+      "id": "high-00",
+      "title": "普通高中课程方案和语文等学科课程标准（2017年版2020年修订）",
+      "publisher": "教育部政府门户网站",
+      "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/W020200603315372317586.zip",
+      "sha256": "30204dfd2357c6d6f3bd66e55538f1fbb62a952459aff9c0293e3e2d608d004f",
+      "downloaded_utc": "2026-12-21T09:23:39+00:00"
+    },
+    {
+      "id": "sjtu26-001",
+      "title": "上海交通大学 2026级培养计划 · 大数据管理与应用(大数据和商务管理)",
+      "publisher": "上海交通大学教务处、网络信息中心",
+      "url": "https://mentor.sjtu.edu.cn/jwc/plans/view/4E34B035069DFFC8E065F8163EE1DCCC/?list_grade=2026&list_college=&list_keyword=&list_page=1",
+      "sha256": "22058506f95ce978bcb0f3c64fbc18d7f0f22dbc134184807821752f7e495bd2",
+      "downloaded_utc": "2026-12-21T12:09:33+00:00"
+    },
+    {
+      "id": "sjtu26-004",
+      "title": "上海交通大学 2026级培养计划 · 金融学",
+      "publisher": "上海交通大学教务处、网络信息中心",
+      "url": "https://mentor.sjtu.edu.cn/jwc/plans/view/4E34B0350051FFC8E065F8163EE1DCCC/?list_grade=2026&list_college=&list_keyword=&list_page=1",
+      "sha256": "508aed2e1a9bbf07ad201ac74ad5ee8507807a62a962f7817e0c92e7d7e4ba89",
+      "downloaded_utc": "2026-12-21T12:09:39+00:00"
+    },
+    {
+      "id": "sjtu26-008",
+      "title": "上海交通大学 2026级培养计划 · 经济学",
+      "publisher": "上海交通大学教务处、网络信息中心",
+      "url": "https://mentor.sjtu.edu.cn/jwc/plans/view/4E34B0350352FFC8E065F8163EE1DCCC/?list_grade=2026&list_college=&list_keyword=&list_page=1",
+      "sha256": "940f4d01efcebad8bb94c3b2bf34c2898dcaffa6ab58b2f9d7597c812712e14f",
+      "downloaded_utc": "2026-12-21T12:09:46+00:00"
+    },
+    {
+      "id": "sjtu26-091",
+      "title": "上海交通大学 2026级培养计划 · 计算机科学与技术",
+      "publisher": "上海交通大学教务处、网络信息中心",
+      "url": "https://mentor.sjtu.edu.cn/jwc/plans/view/4E34A4CBEA26FFC1E065F8163EE1DCCC/?list_grade=2026&list_college=&list_keyword=&list_page=4",
+      "sha256": "0e742b0d43b5d42fc2a81feffe65d1b3952f7ee8c21fd8abd0f217a246642de0",
+      "downloaded_utc": "2026-12-21T12:12:22+00:00"
+    },
+    {
+      "id": "ug-req-00",
+      "title": "《普通高等学校本科专业类教学质量国家标准》（上）.pdf",
+      "publisher": "东北财经大学（国标公开本）",
+      "url": "https://meo.dufe.edu.cn/file/455c44a3-b5f3-11ef-8b6b-005056a49984/%E3%80%8A%E6%99%AE%E9%80%9A%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E6%9C%AC%E7%A7%91%E4%B8%93%E4%B8%9A%E7%B1%BB%E6%95%99%E5%AD%A6%E8%B4%A8%E9%87%8F%E5%9B%BD%E5%AE%B6%E6%A0%87%E5%87%86%E3%80%8B%EF%BC%88%E4%B8%8A%EF%BC%89.pdf",
+      "sha256": "4d6c64ed4f0cc3e8d5e591fd4dfa2d795b1e2efee8a76fecc51a20d9fa732de3",
+      "downloaded_utc": "2026-12-21T09:25:04+00:00"
+    }
+  ],
+  "route_status": "研究设计，尚未开展学习者实测",
+  "upstream_revision": "6218df48a47be5e608b2fc6175327a88cafff441"
+}
