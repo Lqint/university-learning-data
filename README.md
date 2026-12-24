@@ -1,6 +1,41 @@
 # 高校课程与学习能力数据集
 
-## v1.1.0（2026-12-24）
+## v1.2.0（2026-12-24）
+
+本版新增按节点 ID 查询的中文释义表。原有四个数据文件与 v1.1.0 逐字节一致，可单独升级释义表。数据遵循 [CC BY 4.0](LICENSE)。
+
+**下载**　[glossary.json（UTF-8，固定版本）](https://raw.githubusercontent.com/Lqint/university-learning-data/v1.2.0/glossary.json) · [glossary.json.gz（相同内容，gzip 压缩）](https://raw.githubusercontent.com/Lqint/university-learning-data/v1.2.0/glossary.json.gz) · [SHA256SUMS](SHA256SUMS)
+
+引用本版时请注明 Lqint（2026），《高校课程与学习能力数据集》[v1.2.0](https://github.com/Lqint/university-learning-data/tree/v1.2.0)，并说明所作修改。
+
+### 查询节点释义
+
+顶层是对象，键取自 `space.p`、`space.a` 或 `tech` 每行的第一个字段。保留 ID 前缀，避免同名、跨学科词义混淆。每项的 `name` 保留原始名称，`text` 是可展示的中文说明，`kind` 标明内容类型。
+
+| kind | 节点数 | 内容 |
+|---|---:|---|
+| original | 11,662 | 原分义词条，逐字保留自 `space.p[i][10]` |
+| explanation | 546 | 结合学科语境补写的词语释义 |
+| topic | 888 | 技工教学主题、课程活动或标题的导读 |
+| skill | 36 | 回归、最小二乘与算法相关的能力说明 |
+
+共 13,132 个 ID。新增 1,470 个 ID 对应 329 个不同名称，包括不同专业或层级下的同名条目。新增说明由 AI 辅助编写，未经逐条专家审定。原始资料的出处和定位仍在旧表中，不能将补写内容当作原资料引文。候选短语仍保留其原有核验状态。
+
+将 JSON 下载到应用的本地静态资源目录后，可按下例读取。离线构建也可直接在打包时导入。
+
+```js
+const response = await fetch('./glossary.json')
+if (!response.ok) throw new Error('释义表加载失败')
+const glossary = await response.json()
+const entry = glossary['ph:046a257ef457425d0e8a9b77']
+console.log(entry?.name, entry?.text) // 证券组合前沿
+```
+
+正文用 `glossary[node.id]?.text`，推荐原因和出处单独展示。查不到 ID 时可隐藏释义栏，保留原有来源信息。请勿用采集备注代替释义。
+
+**核验范围**　使用知途当前规划器、默认初始状态和 36 个预设职业目标，核心领域路线共命中 178/178 个去重节点。扩展到含技工职业的 370 个目标后，核心路线覆盖 631/1,784 个去重节点，余下 1,153 个为技工教学主题。此处只统计上述路线，切换测评结果、选择自定义目标和浏览路线外地图会遇到其他节点。全库的候选短语、字形、外语词形和教学主题尚未全部配释义。
+
+## v1.1.0 基础数据（2026-12-24）
 
 Lqint/university-learning-data 2026-12-24 中国学校教育知识空间结构化快照：全量知识点、关系、能力、候选学习路线，院校专业与课程记录，以及技工教学主题。数据按 CC BY 4.0 开放，仅覆盖本项目有权许可的原创整理成果；第三方原始资料的权利由各自权利人保留。
 
@@ -14,7 +49,7 @@ Lqint/university-learning-data 2026-12-24 中国学校教育知识空间结构�
 
 引用：Lqint（2026）. 高校课程与学习能力数据集（v1.1.0）. https://github.com/Lqint/university-learning-data/tree/v1.1.0
 
-读取方法：三个 `.json.gz` 都是 gzip 压缩的 UTF-8 JSON，解压后按下方数组下标读取；所有标识符、代码均为字符串，请保留前导零。院校、课程与认定记录是历史版本，不代表当前招生与开课。
+下列三个基础数据包使用 gzip 压缩的 UTF-8 JSON，解压后按下方数组下标读取。所有标识符、代码均为字符串，请保留前导零。院校、课程与认定记录是历史版本，不代表当前招生与开课。
 
 ### 数据字典
 

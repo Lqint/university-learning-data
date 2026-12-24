@@ -4,7 +4,7 @@ title: "高校课程与学习能力数据集"
 type: dataset
 authors:
   - name: "Lqint"
-version: "1.1.0"
+version: "1.2.0"
 date-released: 2026-12-24
 license: CC-BY-4.0
-url: "https://github.com/Lqint/university-learning-data/tree/v1.1.0"
+url: "https://github.com/Lqint/university-learning-data/tree/v1.2.0"
